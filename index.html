@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Make Smoothies in Less Than 5 Minutes - Quick Smoothie Recipe Ideas</title>
+    <meta name="description" content="Learn how to make delicious smoothies in under 5 minutes. Quick smoothie recipes packed with nutrients for women's health. Easy-to-follow guides with 700+ words of expert tips.">
+    <meta name="keywords" content="smoothie recipe, 5 minute smoothies, easy smoothie recipes, healthy smoothies, quick breakfast smoothies">
+    <meta property="og:title" content="How to Make Smoothies in Less Than 5 Minutes">
+    <meta property="og:description" content="Quick and easy smoothie recipes optimized for women's health and wellness">
+    <style>
+        :root {
+            --color-primary: #FF6B9D;
+            --color-secondary: #FEC8D8;
+            --color-accent: #FFDAB9;
+            --color-success: #9DFF6B;
+            --color-text: #2D1B69;
+            --color-light-bg: #FFF8F5;
+            --color-white: #FFFFFF;
+            --color-border: #FFD4E5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--color-text);
+            background: linear-gradient(135deg, var(--color-light-bg) 0%, #FFF0E6 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #FF6B9D 0%, #FF85B3 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);
+        }
+
+        .header-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .brand-logo {
+            width: 153px;
+            height: 164px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            border: 2px dashed rgba(255, 255, 255, 0.3);
+            flex-shrink: 0;
+        }
+
+        .brand-logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .header-title {
+            text-align: left;
+        }
+
+        .header-title h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-title p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(255, 107, 157, 0.15);
+        }
+
+        article {
+            line-height: 1.9;
+        }
+
+        .intro-paragraph {
+            font-size: 1.05em;
+            color: var(--color-text);
+            margin-bottom: 25px;
+            line-height: 2;
+        }
+
+        .strategic-question {
+            background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-accent) 100%);
+            padding: 25px;
+            border-left: 5px solid var(--color-primary);
+            border-radius: 8px;
+            margin: 30px 0;
+            font-size: 1.15em;
+            font-weight: 600;
+            color: var(--color-text);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .strategic-question:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 15px rgba(255, 107, 157, 0.2);
+        }
+
+        .cta-image {
+            width: 100%;
+            max-width: 500px;
+            margin: 30px auto;
+            display: block;
+            cursor: pointer;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(255, 107, 157, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .cta-image:hover {
+            transform: scale(1.02);
+        }
+
+        h2 {
+            color: var(--color-primary);
+            font-size: 1.8em;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            border-bottom: 3px solid var(--color-secondary);
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: var(--color-accent);
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+
+        strong {
+            color: var(--color-primary);
+            font-weight: 700;
+        }
+
+        ul, ol {
+            margin: 20px 0 20px 40px;
+            line-height: 2;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        .conclusion {
+            background: linear-gradient(135deg, var(--color-success) 0%, #A8FF7A 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+            border-left: 5px solid var(--color-text);
+        }
+
+        .conclusion h2 {
+            border-bottom: 3px solid var(--color-text);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--color-text);
+            margin-top: 40px;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-accent) 100%);
+            margin: 10% auto;
+            padding: 40px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            border: 3px solid var(--color-primary);
+            animation: slideDown 0.4s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .modal-title {
+            font-size: 1.5em;
+            color: var(--color-text);
+            margin-bottom: 25px;
+            font-weight: 800;
+            text-align: center;
+        }
+
+        .modal-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 15px 25px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--color-primary) 0%, #FF5A8D 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 157, 0.4);
+        }
+
+        .btn-secondary {
+            background: var(--color-white);
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--color-primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .email-input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid var(--color-primary);
+            border-radius: 8px;
+            font-size: 1em;
+            margin-bottom: 15px;
+            font-family: inherit;
+        }
+
+        .email-input:focus {
+            outline: none;
+            box-shadow: 0 0 10px rgba(255, 107, 157, 0.4);
+            border-color: var(--color-text);
+        }
+
+        .privacy-note {
+            font-size: 0.75em;
+            color: var(--color-text);
+            text-align: center;
+            margin-top: 15px;
+            font-weight: 500;
+        }
+
+        .close {
+            color: var(--color-text);
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .close:hover {
+            color: var(--color-primary);
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .header-title h1 {
+                font-size: 1.8em;
+            }
+
+            main {
+                padding: 25px;
+                margin: 20px;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            .modal-content {
+                margin: 20% auto;
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="brand-logo">
+                <img id="brandImage" src="logo-purple-techyhealt.png" alt="Brand Logo">
+            </div>
+            <div class="header-title">
+                <h1>How to Make Smoothies in Less Than 5 Minutes</h1>
+                <p>Quick, Delicious, and Packed with Women's Health Benefits</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <article>
+            <p class="intro-paragraph">
+                In our fast-paced world, finding time for a nutritious breakfast can feel impossible. Yet, your body needs sustained energy, beautiful skin, and balanced hormones to thrive. That's where <strong>smoothie recipes</strong> become game-changers. These liquid nutrition powerhouses can be prepared in just five minutes, transforming fresh ingredients into a delicious meal that supports your overall wellness. Whether you're rushing to work, hitting the gym, or starting your day right, knowing how to make smoothies quickly is an essential skill every woman should master.
+            </p>
+
+            <div class="strategic-question" onclick="openModal1()">
+                ❓ What if I told you that your morning smoothie could boost your energy, enhance your skin's radiance, and support hormonal balance—all in under 300 seconds?
+            </div>
+
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='300'%3E%3Crect fill='%23FFE5F0' width='500' height='300'/%3E%3Ctext x='50%' y='50%' font-size='24' fill='%23FF6B9D' text-anchor='middle' dominant-baseline='middle' font-weight='bold'%3EClick to discover the perfect smoothie formula%3C/text%3E%3C/svg%3E" alt="Discover the Perfect Smoothie Formula" class="cta-image" onclick="openModal1()">
+
+            <h2>🎯 Why Smoothies Are Perfect for Women's Health</h2>
+            <p>
+                According to nutritional research, <strong>women need approximately 25-30 grams of fiber daily</strong>, yet most consume only half that amount. This is where smoothies excel. I create smoothies that combine fruits, vegetables, and plant-based proteins, making it incredibly easy to hit your nutritional targets while supporting your unique health needs.
+            </p>
+
+            <p>
+                <strong>Beauty from within</strong> is real. The antioxidants found in berries, leafy greens, and citrus fruits help combat free radicals that cause premature aging. I consistently include ingredients like blueberries (packed with anthocyanins), spinach (rich in lutein), and oranges (loaded with vitamin C) because these superfoods directly support skin elasticity and collagen production.
+            </p>
+
+            <h2>⚡ The Science Behind 5-Minute Smoothies</h2>
+            <p>
+                Time efficiency doesn't mean compromising on nutrition. When I prepare a smoothie in five minutes, I follow a strategic formula: <strong>1 cup liquid + 1 cup frozen fruit + 1 cup leafy greens + 1 protein source + 1 healthy fat</strong>. This ratio ensures your smoothie contains <strong>15-25 grams of protein</strong>, keeps blood sugar stable, and keeps you satisfied for 3-4 hours.
+            </p>
+
+            <p>
+                The secret? <strong>Freezing your fruit ahead of time</strong>. I prepare smoothie packs every weekend—combine frozen berries, spinach, and chia seeds in individual containers—so when mornings arrive, I simply blend and go. This reduces active preparation time to literally two minutes.
+            </p>
+
+            <h2>🥗 My Top 5-Minute Smoothie Recipes</h2>
+
+            <h3>1. The Pink Collagen Booster</h3>
+            <p>
+                <strong>Ingredients:</strong> 1 cup unsweetened almond milk, ½ frozen banana, ½ cup frozen strawberries, ¼ cup Greek yogurt, 1 tablespoon raw almonds, 1 scoop collagen powder (optional)
+            </p>
+            <p>
+                This smoothie supports <strong>hormonal balance</strong> through the zinc and magnesium in almonds, while strawberries provide vitamin C for immune support. I love this recipe because it tastes like a dessert while functioning as a powerful wellness drink.
+            </p>
+
+            <h3>2. The Green Energy Powerhouse</h3>
+            <p>
+                <strong>Ingredients:</strong> 1 cup coconut water, 1 cup fresh spinach, ½ frozen mango, ½ frozen pineapple, 1 tablespoon coconut oil, handful of ice
+            </p>
+            <p>
+                Spinach contains iron and folate—crucial for women's energy levels—while tropical fruits provide bromelain (a digestive enzyme) and natural sweetness. <strong>This recipe boosts metabolism and supports healthy digestion</strong>.
+            </p>
+
+            <h3>3. The Hormone-Balancing Berry Blend</h3>
+            <p>
+                <strong>Ingredients:</strong> 1 cup oat milk, ½ cup frozen blueberries, ½ cup frozen raspberries, 1 tablespoon ground flaxseed, ¼ cup oats, 1 teaspoon raw cacao powder
+            </p>
+            <p>
+                <strong>Flaxseeds contain lignans</strong>, which support hormonal health and can help regulate menstrual cycles. The antioxidants in dark berries protect against oxidative stress, while cacao provides mood-boosting phenylethylamine.
+            </p>
+
+            <h3>4. The Post-Workout Recovery Blend</h3>
+            <p>
+                <strong>Ingredients:</strong> 1 cup Greek yogurt mixed with ½ cup water, ½ frozen banana, ½ cup frozen cherries, 1 tablespoon natural peanut butter, pinch of cinnamon
+            </p>
+            <p>
+                <strong>Recovery isn't just for elite athletes</strong>. After your workout, your muscles need protein and carbohydrates. This smoothie delivers 20+ grams of protein and replenishes glycogen stores while cherries' anthocyanins reduce exercise-induced inflammation.
+            </p>
+
+            <h3>5. The Hormone-Supporting Golden Turmeric</h3>
+            <p>
+                <strong>Ingredients:</strong> 1 cup unsweetened almond milk, ½ frozen banana, ¼ cup frozen mango, ½ teaspoon turmeric powder, pinch of black pepper, 1 tablespoon tahini, ½ teaspoon ginger
+            </p>
+            <p>
+                <strong>Turmeric's curcumin is a powerful anti-inflammatory</strong> that can help reduce period-related discomfort and support joint health. Black pepper increases curcumin absorption by up to 2000%, making this combination incredibly effective.
+            </p>
+
+            <h2>💡 Pro Tips for Perfect 5-Minute Smoothies</h2>
+            <ul>
+                <li><strong>Liquid first:</strong> I always add liquid to my blender before solid ingredients. This helps the blades move freely and speeds up blending.</li>
+                <li><strong>Frozen wins:</strong> Frozen fruit creates a naturally thick, creamy texture without needing added ice that dilutes your smoothie.</li>
+                <li><strong>Protein balance:</strong> I ensure every smoothie contains protein—whether from Greek yogurt, plant-based powder, or nuts—to prevent blood sugar spikes.</li>
+                <li><strong>Prep strategically:</strong> Spend 20 minutes on Sunday preparing smoothie packs. Your weekday mornings will thank you.</li>
+                <li><strong>Blend strategically:</strong> Start on low speed for 5 seconds, then increase to high for 30 seconds. You want smooth consistency, not overblended mush.</li>
+            </ul>
+
+            <h2>🌟 Addressing Common Smoothie Concerns</h2>
+            <p>
+                I often hear, "Aren't smoothies high in sugar?" The answer depends on your formula. <strong>I never add refined sugar to my smoothies</strong>. When I blend whole fruit with fiber and protein, the natural sugars are absorbed slowly, preventing the blood sugar spike associated with juices. My smoothies actually support stable energy, not crash-inducing spikes.
+            </p>
+
+            <p>
+                Another concern: "Can smoothies replace meals?" Absolutely, when prepared correctly. <strong>A properly balanced smoothie contains protein, complex carbs, healthy fats, and fiber</strong>—all components of a complete meal. I've replaced breakfast with smoothies for months and noticed improved digestion, clearer skin, and sustained energy.
+            </p>
+
+            <div class="strategic-question" onclick="openModal1()">
+                ❓ Ready to transform your mornings and unlock the specific smoothie formula that aligns with YOUR unique body's needs?
+            </div>
+
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='300'%3E%3Crect fill='%23FFE5F0' width='500' height='300'/%3E%3Ctext x='50%' y='50%' font-size='24' fill='%23FF6B9D' text-anchor='middle' dominant-baseline='middle' font-weight='bold'%3EUnlock Your Personalized Smoothie Guide%3C/text%3E%3C/svg%3E" alt="Personalized Smoothie Guide" class="cta-image" onclick="openModal1()">
+
+            <h2>🎁 Bonus: Making Your 5-Minute Smoothie Ritual Sustainable</h2>
+            <p>
+                I know what makes smoothie habits stick: eliminating friction. I store pre-cut frozen fruit in glass containers labeled by type. I keep my blender on the counter (not in a cabinet) so there's zero activation energy needed. I even prep my protein powder in small mason jars with my almond milk measurements already marked.
+            </p>
+
+            <p>
+                <strong>This isn't perfection</strong>; it's strategy. By removing decision-making and setup time, I ensure that even on my busiest mornings, my body gets the nutrition it deserves.
+            </p>
+
+            <div class="conclusion">
+                <h2>✨ Final Thoughts</h2>
+                <p>
+                    Making smoothies in less than five minutes is entirely achievable once you understand the formula. I've shown you how to combine the right ingredients, leverage frozen produce, and prep strategically so your mornings flow effortlessly. Every smoothie recipe I've shared is optimized for women's unique nutritional needs—supporting energy, beauty, hormonal balance, and overall wellness.
+                </p>
+                <p>
+                    The question isn't whether you have time for a nutritious smoothie. The question is: can you afford NOT to invest five minutes in your health? I decided years ago that this daily ritual is non-negotiable. My energy, my skin, my mood—everything improved. Now, I invite you to experience this transformation yourself. Start tomorrow morning. Choose one recipe. Blend it. Notice how you feel.
+                </p>
+                <p>
+                    <strong>Your healthiest self is just five minutes away.</strong>
+                </p>
+            </div>
+        </article>
+    </main>
+
+    <!-- Modal 1 -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal1()">&times;</span>
+            <div class="modal-title">🥤 Unlock Your Perfect Smoothie Formula for Women's Health</div>
+            <div class="modal-buttons">
+                <button class="btn btn-primary" onclick="redirectClickbank()">TAKE ME STRAIGHT TO THE MATERIAL</button>
+                <button class="btn btn-secondary" onclick="toggleEmailInput()">SAVE EMAIL AND SHOW ME</button>
+            </div>
+            <div id="emailContainer" style="display: none;">
+                <input type="email" id="emailInput" class="email-input" placeholder="Enter your email address" required>
+                <button class="btn btn-primary" onclick="saveEmail()" style="width: 100%;">SEND ME THE MATERIAL</button>
+            </div>
+            <p class="privacy-note">We HATE spam. Your email address is 100% secure.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Smoothie Recipes for Women's Health. All rights reserved.</p>
+        <p style="font-size: 0.9em; margin-top: 10px;">Crafted with ❤️ by a passionate women's health advocate</p>
+    </footer>
+
+    <script>
+        function openModal1() {
+            document.getElementById('modal1').style.display = 'block';
+            document.getElementById('emailContainer').style.display = 'none';
+            document.getElementById('emailInput').value = '';
+        }
+
+        function closeModal1() {
+            document.getElementById('modal1').style.display = 'none';
+        }
+
+        function toggleEmailInput() {
+            const emailContainer = document.getElementById('emailContainer');
+            emailContainer.style.display = emailContainer.style.display === 'none' ? 'block' : 'none';
+            if (emailContainer.style.display === 'block') {
+                document.getElementById('emailInput').focus();
+            }
+        }
+
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+
+        function saveEmail() {
+            const email = document.getElementById('emailInput').value.trim();
+            
+            if (!email) {
+                alert('Please enter your email address');
+                return;
+            }
+
+            if (!validateEmail(email)) {
+                alert('Please enter a valid email address');
+                return;
+            }
+
+            // Send email to your PHP script
+            fetch('save_email.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                },
+                body: 'email=' + encodeURIComponent(email)
+            })
+            .then(response => response.text())
+            .then(data => {
+                // Redirect to ClickBank after saving
+                window.location.href = 'https://22f71qj9ssi8qb2nu93rw6qzyr.hop.clickbank.net';
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('There was an issue. Please try again.');
+            });
+        }
+
+        function redirectClickbank() {
+            window.location.href = 'https://22f71qj9ssi8qb2nu93rw6qzyr.hop.clickbank.net';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('modal1');
+            if (event.target === modal) {
+                closeModal1();
+            }
+        }
+
+        // Optional: Load brand logo from a URL
+        // Uncomment and modify the URL below to load your brand logo
+        // document.getElementById('brandImage').src = 'https://your-domain.com/your-logo.png';
+    </script>
+</body>
+</html>
